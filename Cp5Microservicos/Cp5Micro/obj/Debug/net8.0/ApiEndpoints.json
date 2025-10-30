@@ -1,0 +1,84 @@
+[
+  {
+    "ContainingType": "MovimentacaoController",
+    "Method": "GetTodasMovimentacoes",
+    "RelativePath": "api/Movimentacao",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovimentacaoController",
+    "Method": "RegistrarMovimentacao",
+    "RelativePath": "api/Movimentacao",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "movimentacao",
+        "Type": "Cp5Micro.Domain.MovimentacaoEstoque",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProdutoController",
+    "Method": "GetTodos",
+    "RelativePath": "api/Produto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ProdutoController",
+    "Method": "AddProduto",
+    "RelativePath": "api/Produto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "produto",
+        "Type": "Cp5Micro.Domain.Produto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RelatorioController",
+    "Method": "ProdutosAbaixoEstoqueMinimo",
+    "RelativePath": "api/Relatorio/estoque-baixo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RelatorioController",
+    "Method": "ProdutosVencendoEm7Dias",
+    "RelativePath": "api/Relatorio/produtos-7-dias",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RelatorioController",
+    "Method": "ValorTotalEstoque",
+    "RelativePath": "api/Relatorio/valor-total",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
